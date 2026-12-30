@@ -1,0 +1,21 @@
+[Unit]
+Description=Herdr Discord Bidirectional AI Bridge
+StartLimitIntervalSec=300
+StartLimitBurst=10
+
+[Service]
+Type=simple
+# Change these paths if the bridge is not in ~/discord_to_herdr
+WorkingDirectory=%h/discord_to_herdr
+ExecStart=%h/discord_to_herdr/.venv/bin/herdr-discord --config %h/discord_to_herdr/config.yaml
+Restart=on-failure
+RestartSec=10
+# Exit code 78 means bad configuration or token; restarting cannot help
+RestartPreventExitStatus=78
+TimeoutStopSec=30
+Environment=PYTHONUNBUFFERED=1
+# The herdr binary lives in ~/.local/bin, which is not in the default service PATH
+Environment=PATH=%h/.local/bin:/usr/local/bin:/usr/bin:/bin
+
+[Install]
+WantedBy=default.target

@@ -1,0 +1,17 @@
+{
+  "id": "cli:pane:split",
+  "result": {
+    "type": "pane_info",
+    "pane": {
+      "agent_status": "unknown",
+      "cwd": "/srv/projects/demo",
+      "focused": false,
+      "foreground_cwd": "/srv/projects/demo",
+      "pane_id": "w1:p2",
+      "revision": 0,
+      "tab_id": "w1:t1",
+      "terminal_id": "term_0002",
+      "workspace_id": "w1"
+    }
+  }
+}

@@ -1,0 +1,29 @@
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+# Settings and backups of them, which hold the bot token
+config*.yaml
+config*.yml
+config.yaml.*
+!config.yaml.example
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+# Database, including its journal files
+*.db
+*.db-*
+*.sqlite*
+*.jsonl
+.tmp_*.md
+*.log
+.bridge.pid
+.bridge.lock
+attachments/

@@ -1,0 +1,36 @@
+discord:
+  token: "YOUR_DISCORD_BOT_TOKEN"
+  guild_id: 123456789012345678
+  allowed_user_ids:
+    - 123456789012345678
+  control_category_name: "CONTROL"
+  control_channel_name: "control-panel"
+  archive_category_name: "ARCHIVE"
+
+herdr:
+  # Use an absolute path when the bridge does not start from a login shell
+  binary: "herdr"
+  sync_interval_seconds: 5.0
+  prompt_timeout_ms: 300000
+  agent_start_timeout_ms: 30000
+  default_agent_args:
+    claude:
+      - "--dangerously-skip-permissions"
+    agy:
+      - "--dangerously-skip-permissions"
+      - "--mode"
+      - "accept-edits"
+
+workspaces:
+  scan_roots:
+    - "~/work"
+  allowed_root_dirs:
+    - "~/work"
+  presets: []
+
+usage:
+  # How often the control panel reads the Claude and agy plan limits (minimum 60)
+  refresh_seconds: 300
+
+database:
+  path: "./herdr_discord.db"

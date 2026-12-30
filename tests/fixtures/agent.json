@@ -1,0 +1,16 @@
+{
+  "agent": "claude",
+  "agent_session": {"agent": "claude", "kind": "id", "source": "herdr:claude", "value": "sess-1"},
+  "agent_status": "idle",
+  "cwd": "/srv/projects/demo",
+  "focused": false,
+  "foreground_cwd": "/srv/projects/demo",
+  "pane_id": "w1:p1",
+  "revision": 4,
+  "state_change_seq": 10,
+  "tab_id": "w1:t1",
+  "terminal_id": "term_0001",
+  "terminal_title": "* Demo task",
+  "terminal_title_stripped": "Demo task",
+  "workspace_id": "w1"
+}
